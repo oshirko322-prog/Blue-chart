@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>青チャート学習記録</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="button.css">
+    </head>
+    <body>
+        <header>
+            BLUE CHART
+            <p>数学　学習記録アプリ</p>
+        </header>
+    
+        <main>
+            <!-- 選択画面 -->
+            <section id="home">
+                <h2>目次</h2>
+
+                <h3 class="subject-title">数Ⅰ</h3>
+                <div class="chapter-grid">
+                    <button class="chapter" onclick="showProblems('第１章　数と式')">第１章　数と式</button>
+                    <button class="chapter" onclick="showProblems('第２章　集合と命題')">第２章　集合と命題</button>
+                    <button class="chapter" onclick="showProblems('第３章　二次関数')">第３章　二次関数</button>
+                    <button class="chapter" onclick="showProblems('第４章　図形と計量')">第４章　図形と計量</button>
+                    <button class="chapter" onclick="showProblems('第５章　データの分析')">第５章　データの分析</button>
+                </div>
+
+                <h3 class="subject-title">数A</h3>
+                <div class="chapter-grid">
+                    <button class="chapter" onclick="showProblems('第１章　場合の数')">第１章　場合の数</button>
+                    <button class="chapter" onclick="showProblems('第２章　確率')">第２章　確率</button>
+                    <button class="chapter" onclick="showProblems('第３章　図形の性質')">第３章　図形の性質</button>
+                    <button class="chapter" onclick="showProblems('第４章　数学と人間の活動')">第４章　数学と人間の活動</button>
+                </div>
+                
+                <h3 class="subject-title">数Ⅱ</h3>
+                <div class="chapter-grid">
+                    <button class="chapter" onclick="showProblems('第１章　式と証明')">第１章　式と証明</button>
+                    <button class="chapter" onclick="showProblems('第２章　複素数と方程式')">第２章　複素数と方程式</button>
+                    <button class="chapter" onclick="showProblems('第３章　図形と方程式')">第３章　図形と方程式</button>
+                    <button class="chapter" onclick="showProblems('第４章　三角関数')">第４章　三角関数</button>
+                    <button class="chapter" onclick="showProblems('第５章　指数関数と対数関数')">第５章　指数関数と対数関数</button>
+                    <button class="chapter" onclick="showProblems('第６章　微分法')">第６章　微分法</button>
+                    <button class="chapter" onclick="showProblems('第７章　積分法')">第７章　積分法</button>
+                </div>
+
+                <h3 class="subject-title">数B</h3>
+                <div class="chapter-grid">
+                    <button class="chapter" onclick="showProblems('第１章　数列')">第１章　数列</button>
+                    <button class="chapter" onclick="showProblems('第２章　統計的な推測')">第２章　統計的な推測</button>
+                </div>
+
+                <h3 class="subject-title">数C</h3>
+                <div class="chapter-grid">
+                    <button class="chapter" onclick="showProblems('第１章　平面上のベクトル")">第１章　平面上のベクトル</button>
+                    <button class="chapter" onclick="showProblems('第２章　空間のベクトル')">第２章　空間のベクトル</button>
+
+                </div>
+            </section>
+
+
+            <!-- ここから選択ページ -->
+            <section id="problems" hidden>
+                <button class ="back-btn"onclick="showHome()">目次に戻る</button>
+                <h2 id="chapter-title">ここに章の名前が入る</h2>
+                <div id="problem-grid" class="problem-grid"></div>
+            </section>
+
+            <!-- ここから問題ページ -->
+            <section id="detail" hidden>
+                <button class="back-btn"onclick="backToProblems()">←問題一覧に戻る</button>
+                <h2 id = "problem-title">例題</h2>
+                <p class="status-wrap">
+                    <span id="current-status" class ="status-badge level-1">１：まだやってない</span>
+                </p>
+                <div>
+                    <button onclick="showHint()" hidden>ヒントを見る</button>
+                    <p id="hint" hidden>coming soon</p>
+                </div>
+
+                <div class="record-box">
+                    <h3>理解度を選ぼう</h3>
+                    <div id="level-buttons" class="level-buttons">
+                      <button class="level-btn level-5" onclick="saveLevel(5)">5：完全にできる</button>
+                      <button class="level-btn level-4" onclick="saveLevel(4)">4：完全に理解した</button>
+                      <button class="level-btn level-3" onclick="saveLevel(3)">3：少し理解した</button>
+                      <button class="level-btn level-2" onclick="saveLevel(2)">2：わからないけどやった</button>
+                      <button class="level-btn level-1" onclick="saveLevel(1)">1：まだやってない</button>
+                    </div>
+                    <p id="saved-message"></p>
+                </div>
+
+                <div class="nav-buttons">
+                    <button id="prev-btn" class="nav-btn" onclick="goPrev()">←前の問題</button>
+                    <button id="next-btn" class="nav-btn" onclick="goNext()">次の問題→</button>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
