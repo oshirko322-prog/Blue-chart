@@ -58,3 +58,11 @@ h2 {
     font-weight: bold;
     letter-spacing:0.02em;
 }
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    oberflow-x: hidden;
+}
