@@ -61,7 +61,8 @@
     aspect-ratio : 1 / 1;
     background-color:white;
     border-radius:10px;
-    font-size:16px;
+    font-size:16px auto;
+    padding:0;
     font-weight:bold;
     cursor:pointer;
 }
