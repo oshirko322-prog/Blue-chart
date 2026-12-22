@@ -1,0 +1,237 @@
+/*ページ全体*/
+body {
+    margin: 0;
+    background-color: #f1f6fc;
+    color: #174c9b;
+    font-family: sans-serif;
+}
+
+/*ヘッダー*/
+header {
+    background-color: #174c9b;
+    color: white;
+    text-align: center;
+    padding:30px;
+}
+
+/*メイン部分*/
+main {
+    max-width:700px;
+    margin: 30px auto;
+    padding:15px;
+}
+
+/*目次*/
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/*見出し*/
+h2 {
+    color: #174c9b;
+}
+
+.subject-title {
+    margin:24px 0 12px;
+    padding-left:10px;
+    border-left:4px solid #174c9b;
+    color: #174c9b;
+    font-size:18px;
+}
+
+.status-wrap{
+    margin:8px 0 18px;
+}
+
+.status-badge{
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing:0.02em;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* 目次の統計ボタン */
+.stats-open-btn {
+  display: block;
+  width: 100%;
+  margin: 12px 0 18px;
+  padding: 12px 16px;
+  border: 2px solid #174c9b;
+  border-radius: 10px;
+  background-color: #eaf2fd;
+  color: #174c9b;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* 合計・数I・A・II・B・C のタブ */
+.stats-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+
+.stats-tab {
+  flex: 1 1 28%;
+  min-width: 0;
+  padding: 8px 6px;
+  border: 1px solid #467fc8;
+  border-radius: 999px;
+  background-color: #fff;
+  color: #174c9b;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.stats-tab.active {
+  background-color: #174c9b;
+  border-color: #174c9b;
+  color: #fff;
+}
+
+/* メインの円グラフのカード */
+.progress-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  padding: 20px 16px;
+  background-color: #f7faff;
+  border: 1px solid #dce6f5;
+  border-radius: 12px;
+}
+
+.ring-wrap {
+  position: relative;
+  width: 170px;
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVGを-90度回して、12時の位置からスタートさせる */
+.ring-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.donut-center {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.progress-percent {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2f73e4;
+  line-height: 1.1;
+}
+
+.master-percent {
+  font-size: 16px;
+  font-weight: bold;
+  color: #4a90e2;
+  margin-top: 2px;
+}
+
+/* 右側（スマホでは下）の色の説明リスト */
+.chart-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  color: #334e68;
+}
+
+.chart-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* 分野別ミニ円グラフ（2列） */
+.chapter-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.chapter-stat-card {
+  background-color: #f7faff;
+  border: 1px solid #dce6f5;
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+  min-width: 0;
+}
+
+.chapter-stat-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #174c9b;
+  margin: 0 0 8px;
+  word-break: break-word;
+}
+
+.mini-ring-wrap {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mini-done-percent {
+  font-size: 19px;
+  font-weight: bold;
+  color: #2f73e4;
+  line-height: 1.1;
+}
+
+.mini-master-percent {
+  font-size: 12px;
+  font-weight: bold;
+  color: #4a90e2;
+}
+
+.chapter-stat-meta {
+  font-size: 12px;
+  color: #52606d;
+  margin: 0;
+}
